@@ -30,13 +30,14 @@ Replace R40 with 100k 0402 (RC0402FR-07100KL or equivalent)
 
 # R11
 Replace R11 with voltage divider
+
 Currently D4.2 -> R11 -> U1.38
 
-Replace with the following netlist
-D4.2 -> RX1.1 (17k)
-Rx1.2 -> U1.38
-Rx1.2 -> Rx2.1 (33k)
-Rx2.2 -> TP23
+Replace with the following netlist:
+- D4.2 -> RX1.1 (17k)
+- Rx1.2 -> U1.38
+- Rx1.2 -> Rx2.1 (33k)
+- Rx2.2 -> TP23
 
 ![image](https://github.com/UCSD-E4E/smartfin-pcba-v3/assets/5642851/9ee8c55e-b59f-48e4-9e9e-7a5e1dc1cef7)
 
