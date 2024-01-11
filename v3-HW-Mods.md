@@ -41,3 +41,12 @@ Replace with the following netlist:
 
 ![image](https://github.com/UCSD-E4E/smartfin-pcba-v3/assets/5642851/9ee8c55e-b59f-48e4-9e9e-7a5e1dc1cef7)
 
+# HWMOD 12
+
+Cut traces marked by green X's
+
+Install beige jumper
+
+Install light blue voltage divider and tap to U1.41
+
+![image](https://github.com/UCSD-E4E/smartfin-pcba-v3/assets/5642851/af2a848d-d7ea-4c4c-8bfe-19df97d84c40)
