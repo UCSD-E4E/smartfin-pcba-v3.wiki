@@ -1,5 +1,6 @@
 # U1.42 GND
 Connect jumper from U1.42 to U1.43
+
 ![image](https://github.com/UCSD-E4E/smartfin-pcba-v3/assets/5642851/2079c8b0-73ed-4981-b8bf-e2123260db02)
 
 
