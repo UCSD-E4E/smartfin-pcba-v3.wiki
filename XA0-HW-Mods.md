@@ -56,9 +56,11 @@ Install light blue voltage divider and tap to U1.41
 
 # R21
 
-Replace R21 with 2k 0402
+Replace R21 with 2k 0402 (RC0402FR-07100KL or equivalent)
 
 
 # R22
 
-Replace R22 with 2k 0402
+Replace R22 with 2k 0402 (RC0402FR-07100KL or equivalent)
+
+
