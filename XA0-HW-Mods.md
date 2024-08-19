@@ -53,3 +53,12 @@ Install beige jumper
 Install light blue voltage divider and tap to U1.41
 
 ![image](https://github.com/UCSD-E4E/smartfin-pcba-v3/assets/5642851/af2a848d-d7ea-4c4c-8bfe-19df97d84c40)
+
+# R21
+
+Replace R21 with 2k 0402
+
+
+# R22
+
+Replace R22 with 2k 0402
