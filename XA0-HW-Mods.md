@@ -68,3 +68,4 @@ Replace R22 with 2k 0402 (RC0402FR-07100KL or equivalent)
 Cut trace marked by green X
 
 Install blue jumper
+![image](https://github.com/user-attachments/assets/ac125e05-9290-4d79-84e9-42e231b288e4)
