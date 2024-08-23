@@ -63,7 +63,7 @@ Replace R21 with 2k 0402 (RC0402FR-07100KL or equivalent)
 
 Replace R22 with 2k 0402 (RC0402FR-07100KL or equivalent)
 
-# HWMOD 
+# HWMOD 13
 
 Cut trace marked by green X
 
