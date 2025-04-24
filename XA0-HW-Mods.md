@@ -69,3 +69,9 @@ Cut trace marked by green X
 
 Install blue jumper
 ![image](https://github.com/user-attachments/assets/ac125e05-9290-4d79-84e9-42e231b288e4)
+
+# D3
+Reverse D3 (marked cathode away from WATER)
+
+# D4
+Reverse D4 (marked cathode away from VBUS)
